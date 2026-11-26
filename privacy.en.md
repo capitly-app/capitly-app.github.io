@@ -1,6 +1,6 @@
 # Capitly Privacy Policy
 
-Last updated: 13 November 2026
+Last updated: 26 November 2026
 
 Capitly is a personal finance app for iPhone and iPad. It is built so that your financial data stays with you: there is no account and no tracking. This policy explains what that means in detail.
 
@@ -14,7 +14,7 @@ Email: denken-serum.2p@icloud.com
 
 ## In short
 
-- Capitly does not collect any personal data. The developer cannot see your entries, categories or receipts.
+- The app does not collect any personal data. The developer cannot see your entries, categories or receipts.
 - Everything you enter is stored only on your device.
 - Capitly contains no analytics, no advertising and no tracking, and it does not share data with third parties.
 - Apple Intelligence features run entirely on your device.
@@ -25,7 +25,7 @@ Your entries (amount, date, description, category, repeat interval), your catego
 
 If you back up your device with iCloud Backup or on a computer, this storage is included in the backup like the data of any other app. Backups are handled by Apple and controlled in your device's settings.
 
-You can delete all entries at any time in Settings → Delete All Entries, or delete everything by removing the app.
+You can delete all entries at any time in Settings → Delete all data, or delete everything by removing the app.
 
 ## Camera, photos and files
 
@@ -59,6 +59,8 @@ If you choose Give Feedback in Settings, your email app opens with a message tha
 
 When you email us, we receive your email address, your message and the information above. We use it only to answer you and delete it when it is no longer needed. The legal basis is Art. 6(1)(f) GDPR (our legitimate interest in answering your request).
 
+Our support address is hosted by Apple’s iCloud Mail, so Apple processes your email as our email provider under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Links to other services
 
 The guide for the Apple Pay automation links to a video on YouTube and to a shortcut shared through Apple's iCloud. If you open the video, YouTube's privacy policy applies; if you open the shortcut, Apple's privacy policy applies.
@@ -77,7 +79,9 @@ This website sets no cookies and uses no analytics or tracking.
 
 Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection. Because Capitly does not collect personal data, these rights mainly concern emails you have sent us. Contact us at the address above.
 
-You also have the right to lodge a complaint with a data protection supervisory authority.
+**Right to object:** Where we process data based on our legitimate interest (Art. 6(1)(f) GDPR), you can object at any time on grounds relating to your particular situation (Art. 21 GDPR). We will then stop processing it unless there are compelling legitimate grounds.
+
+You also have the right to lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Bavarian Data Protection Authority (Bayerisches Landesamt für Datenschutzaufsicht), Promenade 18, 91522 Ansbach, Germany, [www.lda.bayern.de](https://www.lda.bayern.de).
 
 ## Changes
 
@@ -85,4 +89,4 @@ If this policy changes, the new version will be published on this page with an u
 
 ---
 
-[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](index.md#deutsch)
+[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](privacy.de.md)

@@ -4,7 +4,7 @@ lang: de
 
 # Datenschutzerklärung für Capitly
 
-Stand: 13. November 2026
+Stand: 26. November 2026
 
 Capitly ist eine Finanz-App für iPhone und iPad. Sie ist so gebaut, dass deine Finanzdaten bei dir bleiben: kein Konto, kein Tracking. Diese Erklärung beschreibt, was das im Einzelnen bedeutet.
 
@@ -18,7 +18,7 @@ E-Mail: denken-serum.2p@icloud.com
 
 ## Kurz gesagt
 
-- Capitly erhebt keine personenbezogenen Daten. Der Entwickler kann deine Einträge, Kategorien und Belege nicht sehen.
+- Die App erhebt keine personenbezogenen Daten. Der Entwickler kann deine Einträge, Kategorien und Belege nicht sehen.
 - Alles, was du eingibst, wird nur auf deinem Gerät gespeichert.
 - Capitly enthält keine Analyse-Tools, keine Werbung und kein Tracking und gibt keine Daten an Dritte weiter.
 - Apple Intelligence-Funktionen laufen vollständig auf deinem Gerät.
@@ -29,7 +29,7 @@ Deine Einträge (Betrag, Datum, Beschreibung, Kategorie, Wiederholung), deine Ka
 
 Wenn du dein Gerät mit iCloud-Backup oder auf einem Computer sicherst, ist dieser Speicher wie bei jeder anderen App im Backup enthalten. Backups werden von Apple verwaltet und in den Einstellungen deines Geräts gesteuert.
 
-Du kannst alle Einträge jederzeit unter Einstellungen → Alle Einträge löschen entfernen oder alles löschen, indem du die App entfernst.
+Du kannst alle Einträge jederzeit unter Einstellungen → Alle Daten löschen entfernen oder alles löschen, indem du die App entfernst.
 
 ## Kamera, Fotos und Dateien
 
@@ -63,6 +63,8 @@ Wenn du in den Einstellungen „Feedback geben“ wählst, öffnet sich deine Ma
 
 Wenn du uns schreibst, erhalten wir deine E-Mail-Adresse, deine Nachricht und die genannten Angaben. Wir verwenden sie nur, um dir zu antworten, und löschen sie, sobald sie nicht mehr benötigt werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (unser berechtigtes Interesse, deine Anfrage zu beantworten).
 
+Unsere Support-Adresse liegt bei Apples iCloud Mail. Apple verarbeitet deine E-Mail deshalb als unser E-Mail-Anbieter, gemäß der [Datenschutzrichtlinie von Apple](https://www.apple.com/de/legal/privacy/).
+
 ## Links zu anderen Diensten
 
 Die Anleitung zur Apple Pay-Automation verlinkt ein Video auf YouTube und einen Kurzbefehl, der über Apples iCloud geteilt wird. Wenn du das Video öffnest, gilt die Datenschutzerklärung von YouTube; wenn du den Kurzbefehl öffnest, die von Apple.
@@ -81,7 +83,9 @@ Diese Website setzt keine Cookies und nutzt keine Analyse-Tools und kein Trackin
 
 Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Da Capitly keine personenbezogenen Daten erhebt, betreffen diese Rechte vor allem E-Mails, die du uns geschickt hast. Schreib uns dazu an die oben genannte Adresse.
 
-Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
+**Widerspruchsrecht:** Soweit wir Daten auf Grundlage unseres berechtigten Interesses verarbeiten (Art. 6 Abs. 1 lit. f DSGVO), kannst du dem aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO). Wir verarbeiten die Daten dann nicht mehr, es sei denn, es liegen zwingende schutzwürdige Gründe vor.
+
+Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht, Promenade 18, 91522 Ansbach, [www.lda.bayern.de](https://www.lda.bayern.de).
 
 ## Änderungen
 
@@ -89,4 +93,4 @@ Wenn sich diese Erklärung ändert, wird die neue Fassung auf dieser Seite mit a
 
 ---
 
-[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](index.md)
+[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](privacy.en.md)

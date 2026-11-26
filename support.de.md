@@ -50,4 +50,4 @@ Capitly erhebt keine Daten. Die vollständige [Datenschutzerklärung](privacy.de
 
 ---
 
-[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](index.md)
+[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](support.en.md)

@@ -46,4 +46,4 @@ Capitly collects no data. Read the full [privacy policy](privacy.en.md).
 
 ---
 
-[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](index.md#deutsch)
+[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](support.de.md)

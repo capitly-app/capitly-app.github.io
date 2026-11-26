@@ -12,10 +12,6 @@ Germany
 Email: denken-serum.2p@icloud.com  
 Phone: +49 170 6665042
 
-## Responsible for the content
-
-Manuel Donaubauer, address as above
-
 ## Consumer dispute resolution
 
 We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.
