@@ -1,5 +1,7 @@
 ---
 lang: de
+description: "Impressum von Capitly: Anbieter und Kontakt."
+permalink: /de/imprint/
 ---
 
 # Impressum
@@ -22,4 +24,4 @@ Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor e
 
 ---
 
-[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](imprint.en.md)
+[Support](/de/support/) · [Datenschutz](/de/privacy/) · [Impressum](/de/imprint/) · [English](/imprint/)

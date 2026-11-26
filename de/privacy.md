@@ -1,5 +1,7 @@
 ---
 lang: de
+description: "Datenschutzerklärung für Capitly: welche Daten die App und diese Website verarbeiten."
+permalink: /de/privacy/
 ---
 
 # Datenschutzerklärung für Capitly
@@ -93,4 +95,4 @@ Wenn sich diese Erklärung ändert, wird die neue Fassung auf dieser Seite mit a
 
 ---
 
-[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](privacy.en.md)
+[Support](/de/support/) · [Datenschutz](/de/privacy/) · [Impressum](/de/imprint/) · [English](/privacy/)

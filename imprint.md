@@ -1,3 +1,8 @@
+---
+lang: en
+permalink: /imprint/
+---
+
 # Legal Notice
 
 Information according to § 5 DDG (German Digital Services Act)
@@ -18,4 +23,4 @@ We are neither willing nor obliged to take part in dispute resolution proceeding
 
 ---
 
-[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](imprint.de.md)
+[Support](/support/) · [Privacy Policy](/privacy/) · [Legal Notice](/imprint/) · [Deutsch](/de/imprint/)

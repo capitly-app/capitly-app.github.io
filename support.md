@@ -1,3 +1,8 @@
+---
+lang: en
+permalink: /support/
+---
+
 # Capitly Support
 
 Questions, problems or ideas? Write to **denken-serum.2p@icloud.com**, or use Settings → Give Feedback in the app, which adds the app and system version for you.
@@ -5,7 +10,7 @@ Questions, problems or ideas? Write to **denken-serum.2p@icloud.com**, or use Se
 ## Frequently asked questions
 
 ### Where is my data stored?
-Only on your device. Capitly has no account and no tracking, so nobody else can see your entries. See the [privacy policy](privacy.en.md).
+Only on your device. Capitly has no account and no tracking, so nobody else can see your entries. See the [privacy policy](/privacy/).
 
 ### Can I use Capitly on several devices?
 Capitly doesn't sync between devices. Each iPhone or iPad keeps its own entries.
@@ -42,8 +47,8 @@ No. The tip is a thank-you that supports development. All features are free, and
 
 ## Privacy
 
-Capitly collects no data. Read the full [privacy policy](privacy.en.md).
+Capitly collects no data. Read the full [privacy policy](/privacy/).
 
 ---
 
-[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](support.de.md)
+[Support](/support/) · [Privacy Policy](/privacy/) · [Legal Notice](/imprint/) · [Deutsch](/de/support/)

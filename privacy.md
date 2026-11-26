@@ -1,3 +1,8 @@
+---
+lang: en
+permalink: /privacy/
+---
+
 # Capitly Privacy Policy
 
 Last updated: 26 November 2026
@@ -89,4 +94,4 @@ If this policy changes, the new version will be published on this page with an u
 
 ---
 
-[Support](support.en.md) · [Privacy Policy](privacy.en.md) · [Legal Notice](imprint.en.md) · [Deutsch](privacy.de.md)
+[Support](/support/) · [Privacy Policy](/privacy/) · [Legal Notice](/imprint/) · [Deutsch](/de/privacy/)

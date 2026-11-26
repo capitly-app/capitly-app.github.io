@@ -1,5 +1,7 @@
 ---
 lang: de
+description: "Hilfe und häufige Fragen zu Capitly, der privaten App für Ausgaben und Einnahmen."
+permalink: /de/support/
 ---
 
 # Capitly Support
@@ -9,7 +11,7 @@ Fragen, Probleme oder Ideen? Schreib an **denken-serum.2p@icloud.com** oder nutz
 ## Häufige Fragen
 
 ### Wo werden meine Daten gespeichert?
-Nur auf deinem Gerät. Capitly hat kein Konto und kein Tracking, deshalb kann niemand sonst deine Einträge sehen. Mehr dazu in der [Datenschutzerklärung](privacy.de.md).
+Nur auf deinem Gerät. Capitly hat kein Konto und kein Tracking, deshalb kann niemand sonst deine Einträge sehen. Mehr dazu in der [Datenschutzerklärung](/de/privacy/).
 
 ### Kann ich Capitly auf mehreren Geräten nutzen?
 Capitly synchronisiert nicht zwischen Geräten. Jedes iPhone und iPad hat seine eigenen Einträge.
@@ -46,8 +48,8 @@ Nein. Das Trinkgeld ist ein Dankeschön und unterstützt die Weiterentwicklung. 
 
 ## Datenschutz
 
-Capitly erhebt keine Daten. Die vollständige [Datenschutzerklärung](privacy.de.md) findest du hier.
+Capitly erhebt keine Daten. Die vollständige [Datenschutzerklärung](/de/privacy/) findest du hier.
 
 ---
 
-[Support](support.de.md) · [Datenschutz](privacy.de.md) · [Impressum](imprint.de.md) · [English](support.en.md)
+[Support](/de/support/) · [Datenschutz](/de/privacy/) · [Impressum](/de/imprint/) · [English](/support/)

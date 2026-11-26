@@ -11,7 +11,10 @@ Everything here is served from GitHub Pages itself, so no visitor data goes to a
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
   </head>
   <body>
+    {% comment %} Back to the home page in the page's language: German pages set lang: de. {% endcomment %}
+    {% if page.lang == 'de' %}{% assign home = '/de/' %}{% else %}{% assign home = '/' %}{% endif %}
     <div class="container-lg px-3 my-5 markdown-body">
+      <p><a href="{{ home | relative_url }}">← Capitly</a></p>
       {{ content }}
     </div>
   </body>
