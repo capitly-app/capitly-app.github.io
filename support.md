@@ -16,7 +16,7 @@ Only on your device. Capitly has no account and no tracking, so nobody else can 
 Capitly doesn't sync between devices. Each iPhone or iPad keeps its own entries.
 
 ### How do I keep my data safe?
-Your entries are part of your device backup (iCloud Backup or a backup on your computer). If you restore your device from that backup, your entries come back.
+Use Settings → Save Backup… to save a file with all your data, for example to iCloud Drive, and Settings → Restore Backup… to bring it back, also on a new device. Your entries are also part of your device backup (iCloud Backup or a backup on your computer).
 
 ### Which features need Apple Intelligence?
 Reading receipts, the month and year summaries and the category suggestions for Apple Pay payments. They need a device that supports Apple Intelligence, with Apple Intelligence turned on in Settings. Everything else works on every supported device.
@@ -26,7 +26,7 @@ Open Settings → Log Apple Pay Automatically in Capitly and follow the steps. Y
 
 ### Why wasn't a payment logged?
 - Only payments with the iPhone the automation is set up on, or with an Apple Watch paired to it, are logged. Payments with an iPad or another iPhone aren't.
-- Payments in apps or on websites may not trigger the automation.
+- Payments in apps or on websites don't trigger the automation.
 - Your iPhone needs an internet connection when you pay.
 - Payments without an amount, such as Express Transit, can't be logged.
 
@@ -37,7 +37,13 @@ When Siri has to ask for the category or the amount, it can ask again instead of
 On the entries, category and search screens, tap the sort button at the top right. Pick date, name, amount or category, then the direction. Each screen opens sorted by date, newest first.
 
 ### Which currency does Capitly use?
-The currency of your device's region.
+Your main currency: the currency of your device's region, saved with your data. It stays the same if you change the region later.
+
+### Can I record payments in another currency?
+Yes, from a scanned receipt or an Apple Pay payment. Capitly reads the currency off the receipt or the payment, keeps what you paid and converts it into your main currency with the European Central Bank's latest reference rate on that day. If your bank charged a different amount, type it in: it is kept.
+
+### Why does an entry show a clock or an exclamation mark?
+A clock means the entry is waiting for its exchange rate, usually because there was no internet connection. It converts by itself once you're online, and until then it isn't in your totals. An exclamation mark means there is no ECB rate for that currency: open the entry and enter the amount in your main currency.
 
 ### How do I delete all my data?
 Settings → Delete all data removes every entry. Deleting the app removes everything.

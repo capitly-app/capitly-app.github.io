@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Capitly Privacy Policy
 
-Last updated: 26 November 2026
+Last updated: 2 December 2026
 
 Capitly is a personal finance app for iPhone and iPad. It is built so that your financial data stays with you: there is no account and no tracking. This policy explains what that means in detail.
 
@@ -23,10 +23,13 @@ Email: denken-serum.2p@icloud.com
 - Everything you enter is stored only on your device.
 - Capitly contains no analytics, no advertising and no tracking, and it does not share data with third parties.
 - Apple Intelligence features run entirely on your device.
+- To convert payments in other currencies, Capitly downloads the public exchange rates of the European Central Bank. Nothing about you or your entries is sent.
 
 ## Data stored on your device
 
-Your entries (amount, date, description, category, repeat interval), your categories and your settings are stored in Capitly's private storage on your device. They never leave it through Capitly.
+Your entries (amount and its currency, for a payment in another currency also what it cost there and the exchange rate, date, description, category, repeat interval), your categories and your settings are stored in Capitly's private storage on your device. They never leave it through Capitly.
+
+If you use Save Backup in Settings, Capitly writes a file with all of this data to the place you choose, such as iCloud Drive. Where you save it decides who stores it: in iCloud Drive, Apple stores it for you. Capitly does not upload it anywhere by itself.
 
 If you back up your device with iCloud Backup or on a computer, this storage is included in the backup like the data of any other app. Backups are handled by Apple and controlled in your device's settings.
 
@@ -42,6 +45,14 @@ A receipt is read on your device to fill in an entry. Capitly does not keep the 
 
 Capitly uses Apple's on-device foundation model to read receipts, write summaries of a month or year and suggest a category for Apple Pay payments. This processing happens entirely on your device. Nothing is sent to the developer or to a server.
 
+## Exchange rates
+
+When an entry paid in another currency needs an exchange rate, Capitly downloads the euro foreign exchange reference rates that the European Central Bank (ECB) publishes for everyone, from www.ecb.europa.eu. Capitly sends nothing about you or your entries with it. As with any download, the ECB's server receives your device's IP address and technical details of the request, which the ECB processes under its [privacy statement](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.en.html). The developer receives none of it.
+
+Capitly asks only when a payment in another currency needs a rate it doesn't have yet, usually at most once per ECB publication, and keeps the rates on your device. Unless you record a payment in another currency, Capitly makes no such request.
+
+Source of the rates: European Central Bank, euro foreign exchange reference rates. Rates between two currencies other than the euro are calculated by Capitly from them. ECB reference rates are published for information purposes; the amount your bank charges can differ, and you can enter it instead.
+
 ## Siri, Shortcuts and Spotlight
 
 You can add entries with Siri and Shortcuts, and find them in Spotlight. Capitly adds your entries to an on-device search index so they appear in Spotlight; you can remove them from search in the iOS Settings app.
@@ -50,7 +61,7 @@ Requests you make to Siri are processed by Apple under Apple's privacy policy. C
 
 ## Apple Pay automation
 
-If you set up the optional Shortcuts automation, the Shortcuts app passes a payment's amount, merchant and name to Capitly when you pay with Apple Pay. Capitly saves the amount and the merchant as an entry on your device. The name is only used on device to suggest a category and is not stored.
+If you set up the optional Shortcuts automation, the Shortcuts app passes a payment's amount, merchant and name to Capitly when you pay with Apple Pay. Capitly saves the amount, its currency and the merchant as an entry on your device. The name is only used on device to suggest a category and is not stored.
 
 Capitly does not access your cards, your Wallet or your bank, and it does not use Apple's FinanceKit.
 

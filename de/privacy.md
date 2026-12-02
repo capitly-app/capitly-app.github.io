@@ -6,7 +6,7 @@ permalink: /de/privacy/
 
 # Datenschutzerklärung für Capitly
 
-Stand: 26. November 2026
+Stand: 2. Dezember 2026
 
 Capitly ist eine Finanz-App für iPhone und iPad. Sie ist so gebaut, dass deine Finanzdaten bei dir bleiben: kein Konto, kein Tracking. Diese Erklärung beschreibt, was das im Einzelnen bedeutet.
 
@@ -24,10 +24,13 @@ E-Mail: denken-serum.2p@icloud.com
 - Alles, was du eingibst, wird nur auf deinem Gerät gespeichert.
 - Capitly enthält keine Analyse-Tools, keine Werbung und kein Tracking und gibt keine Daten an Dritte weiter.
 - Apple Intelligence-Funktionen laufen vollständig auf deinem Gerät.
+- Um Zahlungen in anderen Währungen umzurechnen, lädt Capitly die öffentlichen Wechselkurse der Europäischen Zentralbank. Dabei wird nichts über dich oder deine Einträge gesendet.
 
 ## Daten auf deinem Gerät
 
-Deine Einträge (Betrag, Datum, Beschreibung, Kategorie, Wiederholung), deine Kategorien und deine Einstellungen werden im privaten Speicher von Capitly auf deinem Gerät abgelegt. Capitly überträgt sie nirgendwohin.
+Deine Einträge (Betrag und seine Währung, bei einer Zahlung in einer anderen Währung auch der dort bezahlte Betrag und der Wechselkurs, Datum, Beschreibung, Kategorie, Wiederholung), deine Kategorien und deine Einstellungen werden im privaten Speicher von Capitly auf deinem Gerät abgelegt. Capitly überträgt sie nirgendwohin.
+
+Mit „Backup sichern“ in den Einstellungen schreibt Capitly eine Datei mit all diesen Daten an einen Ort deiner Wahl, etwa iCloud Drive. Dort speichert Apple sie für dich. Capitly lädt sie nicht von sich aus irgendwohin hoch.
 
 Wenn du dein Gerät mit iCloud-Backup oder auf einem Computer sicherst, ist dieser Speicher wie bei jeder anderen App im Backup enthalten. Backups werden von Apple verwaltet und in den Einstellungen deines Geräts gesteuert.
 
@@ -43,6 +46,14 @@ Ein Beleg wird auf deinem Gerät gelesen, um einen Eintrag auszufüllen. Capitly
 
 Capitly nutzt Apples On-Device-Sprachmodell, um Belege zu lesen, Zusammenfassungen eines Monats oder Jahres zu schreiben und eine Kategorie für Apple Pay-Zahlungen vorzuschlagen. Diese Verarbeitung findet vollständig auf deinem Gerät statt. Es wird nichts an den Entwickler oder an einen Server gesendet.
 
+## Wechselkurse
+
+Braucht ein Eintrag in einer anderen Währung einen Wechselkurs, lädt Capitly die öffentlichen Euro-Referenzkurse der Europäischen Zentralbank (EZB) von www.ecb.europa.eu. Dabei sendet Capitly nichts über dich oder deine Einträge. Wie bei jedem Download erhält der Server der EZB die IP-Adresse deines Geräts und technische Angaben zur Anfrage. Die EZB verarbeitet sie gemäß ihrer [Datenschutzerklärung](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.de.html). Der Entwickler erhält davon nichts.
+
+Die Kurse werden nur geladen, wenn Capitly sie für eine Zahlung braucht, meist höchstens einmal pro Veröffentlichung der EZB. Danach bleiben sie auf deinem Gerät gespeichert. Solange du keine Zahlung in einer anderen Währung erfasst, lädt Capitly nichts.
+
+Quelle der Kurse: Europäische Zentralbank, Euro-Referenzkurse. Kurse zwischen zwei Währungen außer dem Euro berechnet Capitly daraus. Die EZB veröffentlicht ihre Referenzkurse nur zur Information. Bucht deine Bank einen anderen Betrag ab, kannst du ihn in Capitly korrigieren.
+
 ## Siri, Kurzbefehle und Spotlight
 
 Du kannst Einträge mit Siri und Kurzbefehlen hinzufügen und sie in Spotlight finden. Capitly legt deine Einträge dafür in einem Suchindex auf deinem Gerät ab. In der Einstellungen-App kannst du sie aus der Suche ausblenden.
@@ -51,7 +62,7 @@ Anfragen an Siri verarbeitet Apple gemäß Apples Datenschutzrichtlinie. Capitly
 
 ## Apple Pay-Automation
 
-Wenn du die optionale Kurzbefehl-Automation einrichtest, übergibt die Kurzbefehle-App bei einer Apple Pay-Zahlung den Betrag, den Händler und den Namen der Zahlung an Capitly. Capitly speichert den Betrag und den Händler als Eintrag auf deinem Gerät. Der Name wird nur auf dem Gerät für einen Kategorievorschlag verwendet und nicht gespeichert.
+Wenn du die optionale Kurzbefehl-Automation einrichtest, übergibt die Kurzbefehle-App bei einer Apple Pay-Zahlung den Betrag, den Händler und den Namen der Zahlung an Capitly. Capitly speichert den Betrag, seine Währung und den Händler als Eintrag auf deinem Gerät. Der Name wird nur auf dem Gerät für einen Kategorievorschlag verwendet und nicht gespeichert.
 
 Capitly greift nicht auf deine Karten, dein Wallet oder deine Bank zu und nutzt Apples FinanceKit nicht.
 
