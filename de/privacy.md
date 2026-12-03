@@ -6,7 +6,7 @@ permalink: /de/privacy/
 
 # Datenschutzerklärung für Capitly
 
-Stand: 2. Dezember 2026
+Stand: 3. Dezember 2026
 
 Capitly ist eine Finanz-App für iPhone und iPad. Sie ist so gebaut, dass deine Finanzdaten bei dir bleiben: kein Konto, kein Tracking. Diese Erklärung beschreibt, was das im Einzelnen bedeutet.
 
@@ -24,7 +24,7 @@ E-Mail: denken-serum.2p@icloud.com
 - Alles, was du eingibst, wird nur auf deinem Gerät gespeichert.
 - Capitly enthält keine Analyse-Tools, keine Werbung und kein Tracking und gibt keine Daten an Dritte weiter.
 - Apple Intelligence-Funktionen laufen vollständig auf deinem Gerät.
-- Um Zahlungen in anderen Währungen umzurechnen, lädt Capitly die öffentlichen Wechselkurse der Europäischen Zentralbank. Dabei wird nichts über dich oder deine Einträge gesendet.
+- Um Zahlungen in anderen Währungen umzurechnen, lädt Capitly die öffentlichen Wechselkurse der Europäischen Zentralbank. Deine Einträge bleiben dabei auf deinem Gerät.
 
 ## Daten auf deinem Gerät
 
@@ -48,7 +48,7 @@ Capitly nutzt Apples On-Device-Sprachmodell, um Belege zu lesen, Zusammenfassung
 
 ## Wechselkurse
 
-Braucht ein Eintrag in einer anderen Währung einen Wechselkurs, lädt Capitly die öffentlichen Euro-Referenzkurse der Europäischen Zentralbank (EZB) von www.ecb.europa.eu. Dabei sendet Capitly nichts über dich oder deine Einträge. Wie bei jedem Download erhält der Server der EZB die IP-Adresse deines Geräts und technische Angaben zur Anfrage. Die EZB verarbeitet sie gemäß ihrer [Datenschutzerklärung](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.de.html). Der Entwickler erhält davon nichts.
+Braucht ein Eintrag in einer anderen Währung einen Wechselkurs, lädt Capitly die öffentlichen Euro-Referenzkurse der Europäischen Zentralbank (EZB) von www.ecb.europa.eu. Deine Einträge werden dabei nicht übertragen. Wie bei jedem Download erhält der Server der EZB die IP-Adresse deines Geräts und technische Angaben zur Anfrage. Die EZB verarbeitet sie gemäß ihrer [Datenschutzerklärung](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.de.html). Der Entwickler erhält davon nichts.
 
 Die Kurse werden nur geladen, wenn Capitly sie für eine Zahlung braucht, meist höchstens einmal pro Veröffentlichung der EZB. Danach bleiben sie auf deinem Gerät gespeichert. Solange du keine Zahlung in einer anderen Währung erfasst, lädt Capitly nichts.
 

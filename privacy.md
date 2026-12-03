@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Capitly Privacy Policy
 
-Last updated: 2 December 2026
+Last updated: 3 December 2026
 
 Capitly is a personal finance app for iPhone and iPad. It is built so that your financial data stays with you: there is no account and no tracking. This policy explains what that means in detail.
 
@@ -23,7 +23,7 @@ Email: denken-serum.2p@icloud.com
 - Everything you enter is stored only on your device.
 - Capitly contains no analytics, no advertising and no tracking, and it does not share data with third parties.
 - Apple Intelligence features run entirely on your device.
-- To convert payments in other currencies, Capitly downloads the public exchange rates of the European Central Bank. Nothing about you or your entries is sent.
+- To convert payments in other currencies, Capitly downloads the public exchange rates of the European Central Bank. Your entries stay on your device.
 
 ## Data stored on your device
 
@@ -47,7 +47,7 @@ Capitly uses Apple's on-device foundation model to read receipts, write summarie
 
 ## Exchange rates
 
-When an entry paid in another currency needs an exchange rate, Capitly downloads the euro foreign exchange reference rates that the European Central Bank (ECB) publishes for everyone, from www.ecb.europa.eu. Capitly sends nothing about you or your entries with it. As with any download, the ECB's server receives your device's IP address and technical details of the request, which the ECB processes under its [privacy statement](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.en.html). The developer receives none of it.
+When an entry paid in another currency needs an exchange rate, Capitly downloads the euro foreign exchange reference rates that the European Central Bank (ECB) publishes for everyone, from www.ecb.europa.eu. Your entries are not transferred. As with any download, the ECB's server receives your device's IP address and technical details of the request, which the ECB processes under its [privacy statement](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.en.html). The developer receives none of it.
 
 Capitly asks only when a payment in another currency needs a rate it doesn't have yet, usually at most once per ECB publication, and keeps the rates on your device. Unless you record a payment in another currency, Capitly makes no such request.
 
