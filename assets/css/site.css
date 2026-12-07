@@ -179,23 +179,16 @@ main {
     min-height: 44px;
 }
 
-/* Stands in for the App Store badge until launch; same height as the badge, not a link. */
-.coming-soon {
-    display: inline-flex;
-    align-items: center;
-    min-height: 54px;
-    margin: 0;
-    padding: 0 24px;
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    border-radius: 999px;
-    font-size: 1.0625rem;
-    font-weight: 600;
-}
-
 /* Below the badge while 1.0 is only in the German and Austrian App Stores. */
 .availability {
     margin: 12px 0 0;
-    font-size: 0.875rem;
+    font-size: 1rem;
+}
+
+/* The pre-order release date, on its own line and a step larger than the availability line. */
+.release-date {
+    font-size: 1.25rem;
+    font-weight: 600;
 }
 
 .store-link img {
