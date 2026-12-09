@@ -17,7 +17,7 @@ Nur auf deinem Gerät. Capitly hat kein Konto und kein Tracking, deshalb kann ni
 Capitly synchronisiert nicht zwischen Geräten. Jedes iPhone und iPad hat seine eigenen Einträge.
 
 ### Wie sichere ich meine Daten?
-Unter Einstellungen → Backup sichern … speicherst du eine Datei mit all deinen Daten, etwa in iCloud Drive. Mit Einstellungen → Backup wiederherstellen … holst du sie zurück, auch auf einem neuen Gerät. Außerdem sind deine Einträge Teil deines Geräte-Backups (iCloud-Backup oder Backup auf deinem Computer).
+Unter Einstellungen → Backup sichern … speicherst du eine unverschlüsselte Datei mit all deinen Daten (Einträge, wiederkehrende Einträge, Kategorien und Hauptwährung), etwa in iCloud Drive. Mit Einstellungen → Backup wiederherstellen … holst du sie zurück, auch auf einem neuen Gerät. Außerdem sind deine Einträge Teil deines Geräte-Backups (iCloud-Backup oder Backup auf deinem Computer).
 
 ### Welche Funktionen brauchen Apple Intelligence?
 Das Lesen von Belegen, die Monats- und Jahreszusammenfassungen und die Kategorievorschläge für Apple Pay-Zahlungen. Dafür brauchst du ein Gerät, das Apple Intelligence unterstützt, und Apple Intelligence muss in den Einstellungen aktiviert sein. Alles andere funktioniert auf jedem unterstützten Gerät.
@@ -38,13 +38,16 @@ Wenn Siri nach der Kategorie oder dem Betrag fragen muss, fragt Siri manchmal er
 Tippe in den Einträgen, einer Kategorie oder der Suche oben rechts auf den Sortieren-Button. Wähle Datum, Name, Betrag oder Kategorie und danach die Reihenfolge. Jede Ansicht startet nach Datum sortiert, die neuesten zuerst.
 
 ### Welche Währung nutzt Capitly?
-Deine Hauptwährung: die Währung der Region deines Geräts, gespeichert mit deinen Daten. Sie bleibt gleich, auch wenn du die Region später änderst.
+Deine Hauptwährung: zuerst die Währung der Region deines Geräts, gespeichert mit deinen Daten. Änderst du die Region später, bleibt sie gleich. Capitly fragt dich einmal, ob du wechseln willst.
+
+### Kann ich meine Hauptwährung ändern?
+Ja, unter Einstellungen → Hauptwährung. Capitly rechnet jeden Eintrag mit dem Referenzkurs der Europäischen Zentralbank seines Tages um. Wiederkehrende Einträge werden einmal mit dem heutigen Kurs umgerechnet. Für den Wechsel brauchst du eine Internetverbindung. Sichere vorher ein Backup, wenn du den jetzigen Stand behalten willst. Einen weiteren Wechsel kannst du starten, sobald alle Einträge umgerechnet sind. Wechselst du zur alten Währung zurück, rechnet Capitly alle Einträge erneut um. Die Beträge können dann um ein paar Cent abweichen.
 
 ### Kann ich Zahlungen in einer anderen Währung erfassen?
 Ja, über einen gescannten Beleg oder eine Apple Pay-Zahlung. Capitly erkennt die Währung und behält den bezahlten Betrag. Der Betrag wird mit dem Referenzkurs der Europäischen Zentralbank umgerechnet, der an diesem Tag gilt. Hat deine Bank einen anderen Betrag abgebucht, trag ihn einfach ein. Er bleibt dann erhalten.
 
 ### Warum zeigt ein Eintrag eine Uhr oder ein Ausrufezeichen?
-Eine Uhr bedeutet: Der Eintrag wartet auf seinen Wechselkurs, meist weil keine Internetverbindung bestand. Sobald du online bist, wird er von selbst umgerechnet. Bis dahin zählt er nicht in deinen Summen. Ein Ausrufezeichen bedeutet: Für diese Währung gibt es keinen EZB-Kurs. Öffne den Eintrag und trag den Betrag in deiner Hauptwährung ein.
+Eine Uhr bedeutet: Der Eintrag wartet auf seinen Wechselkurs, meist weil keine Internetverbindung bestand. Sobald du online bist, wird er von selbst umgerechnet. Bis dahin wird er bei deinen Ausgaben und Einnahmen nicht mitgezählt. Ein Ausrufezeichen bedeutet: Für diese Währung oder diesen Tag gibt es keinen EZB-Kurs (vor 1999 oder bei einer Währung, die die EZB erst später aufgenommen hat). Öffne den Eintrag und trag den Betrag in deiner Hauptwährung ein.
 
 ### Wie lösche ich alle meine Daten?
 Einstellungen → Alle Daten löschen entfernt alle Einträge. Wenn du die App löschst, ist alles entfernt.

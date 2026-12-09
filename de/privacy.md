@@ -6,7 +6,7 @@ permalink: /de/privacy/
 
 # Datenschutzerklärung für Capitly
 
-Stand: 3. Dezember 2026
+Stand: 9. Dezember 2026
 
 Capitly ist eine Finanz-App für iPhone und iPad. Sie ist so gebaut, dass deine Finanzdaten bei dir bleiben: kein Konto, kein Tracking. Diese Erklärung beschreibt, was das im Einzelnen bedeutet.
 
@@ -30,7 +30,7 @@ E-Mail: denken-serum.2p@icloud.com
 
 Deine Einträge (Betrag und seine Währung, bei einer Zahlung in einer anderen Währung auch der dort bezahlte Betrag und der Wechselkurs, Datum, Beschreibung, Kategorie, Wiederholung), deine Kategorien und deine Einstellungen werden im privaten Speicher von Capitly auf deinem Gerät abgelegt. Capitly überträgt sie nirgendwohin.
 
-Mit „Backup sichern“ in den Einstellungen schreibt Capitly eine Datei mit all diesen Daten an einen Ort deiner Wahl, etwa iCloud Drive. Dort speichert Apple sie für dich. Capitly lädt sie nicht von sich aus irgendwohin hoch.
+Mit „Backup sichern“ in den Einstellungen schreibt Capitly eine unverschlüsselte Datei mit all diesen Daten an einen Ort deiner Wahl, etwa iCloud Drive. Capitly lädt die Datei nirgendwohin hoch. Sie ist unverschlüsselt: Jeder, der Zugriff auf sie hat, kann sie lesen.
 
 Wenn du dein Gerät mit iCloud-Backup oder auf einem Computer sicherst, ist dieser Speicher wie bei jeder anderen App im Backup enthalten. Backups werden von Apple verwaltet und in den Einstellungen deines Geräts gesteuert.
 
@@ -50,7 +50,7 @@ Capitly nutzt Apples On-Device-Sprachmodell, um Belege zu lesen, Zusammenfassung
 
 Braucht ein Eintrag in einer anderen Währung einen Wechselkurs, lädt Capitly die öffentlichen Euro-Referenzkurse der Europäischen Zentralbank (EZB) von www.ecb.europa.eu. Deine Einträge werden dabei nicht übertragen. Wie bei jedem Download erhält der Server der EZB die IP-Adresse deines Geräts und technische Angaben zur Anfrage. Die EZB verarbeitet sie gemäß ihrer [Datenschutzerklärung](https://www.ecb.europa.eu/services/data-protection/privacy-statements/html/ecb.privacy_statement_website.de.html). Der Entwickler erhält davon nichts.
 
-Die Kurse werden nur geladen, wenn Capitly sie für eine Zahlung braucht, meist höchstens einmal pro Veröffentlichung der EZB. Danach bleiben sie auf deinem Gerät gespeichert. Solange du keine Zahlung in einer anderen Währung erfasst, lädt Capitly nichts.
+Die Kurse werden nur geladen, wenn Capitly sie für eine Zahlung oder einen Wechsel deiner Hauptwährung braucht, meist höchstens einmal pro Veröffentlichung der EZB. Danach bleiben sie auf deinem Gerät gespeichert. Solange du keine Zahlung in einer anderen Währung erfasst und deine Hauptwährung nicht wechselst, lädt Capitly nichts.
 
 Quelle der Kurse: Europäische Zentralbank, Euro-Referenzkurse. Kurse zwischen zwei Währungen außer dem Euro berechnet Capitly daraus. Die EZB veröffentlicht ihre Referenzkurse nur zur Information. Bucht deine Bank einen anderen Betrag ab, kannst du ihn in Capitly korrigieren.
 
