@@ -36,6 +36,9 @@ When Siri has to ask for the category or the amount, it can ask again instead of
 ### How do I sort my entries?
 On the entries, category and search screens, tap the sort button at the top right. Pick date, name, amount or category, then the direction. Each screen opens sorted by date, newest first.
 
+### How do I change or stop a recurring entry?
+Open Search and tap the Recurring Entries tile after Income, then tap the entry, or swipe it to stop it. You can change the amount, description, category, interval or next date for the entries to come, or tap Stop Repeating. The entries already added stay as they are. When you edit one of its entries instead, Capitly asks whether the change is for this entry only or for all future entries. The top of that screen shows what your recurring entries come to in an average month.
+
 ### Which currency does Capitly use?
 Your main currency: at first the currency of your device's region, saved with your data. It doesn't change by itself if you change the region later; Capitly asks you once whether to switch.
 

@@ -37,6 +37,9 @@ Wenn Siri nach der Kategorie oder dem Betrag fragen muss, fragt Siri manchmal er
 ### Wie sortiere ich meine Einträge?
 Tippe in den Einträgen, einer Kategorie oder der Suche oben rechts auf den Sortieren-Button. Wähle Datum, Name, Betrag oder Kategorie und danach die Reihenfolge. Jede Ansicht startet nach Datum sortiert, die neuesten zuerst.
 
+### Wie ändere oder beende ich einen wiederkehrenden Eintrag?
+Öffne die Suche, tippe auf die Kachel „Wiederkehrende Einträge“ nach den Einnahmen und dann auf den Eintrag, oder wische ihn zur Seite, um ihn zu beenden. Du kannst Betrag, Beschreibung, Kategorie, Intervall oder nächstes Datum für die kommenden Einträge ändern oder auf „Wiederholung beenden“ tippen. Die bereits hinzugefügten Einträge bleiben, wie sie sind. Bearbeitest du stattdessen einen seiner Einträge, fragt Capitly, ob die Änderung nur für diesen oder für alle zukünftigen Einträge gilt. Oben auf diesem Bildschirm siehst du, was deine wiederkehrenden Einträge in einem durchschnittlichen Monat ausmachen.
+
 ### Welche Währung nutzt Capitly?
 Deine Hauptwährung: zuerst die Währung der Region deines Geräts, gespeichert mit deinen Daten. Änderst du die Region später, bleibt sie gleich. Capitly fragt dich einmal, ob du wechseln willst.
 
