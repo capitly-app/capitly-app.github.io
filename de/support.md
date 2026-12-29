@@ -8,6 +8,8 @@ permalink: /de/support/
 
 Fragen, Probleme oder Ideen? Schreib an **denken-serum.2p@icloud.com** oder nutze in der App Einstellungen → Feedback geben. Dabei werden App- und Systemversion automatisch ergänzt.
 
+**Ab Januar 2027:** Backups, Zahlungen in anderen Währungen, der Wechsel der Hauptwährung und das Verwalten wiederkehrender Einträge sind neu in Capitly 1.1.
+
 ## Häufige Fragen
 
 ### Wo werden meine Daten gespeichert?
@@ -17,7 +19,7 @@ Nur auf deinem Gerät. Capitly hat kein Konto und kein Tracking, deshalb kann ni
 Capitly synchronisiert nicht zwischen Geräten. Jedes iPhone und iPad hat seine eigenen Einträge.
 
 ### Wie sichere ich meine Daten?
-Unter Einstellungen → Backup sichern … speicherst du eine unverschlüsselte Datei mit all deinen Daten (Einträge, wiederkehrende Einträge, Kategorien und Hauptwährung), etwa in iCloud Drive. Mit Einstellungen → Backup wiederherstellen … holst du sie zurück, auch auf einem neuen Gerät. Außerdem sind deine Einträge Teil deines Geräte-Backups (iCloud-Backup oder Backup auf deinem Computer).
+Ab Version 1.1 speicherst du unter Einstellungen → Backup sichern … eine unverschlüsselte Datei mit all deinen Daten (Einträge, wiederkehrende Einträge, Kategorien und Hauptwährung), etwa in iCloud Drive. Mit Einstellungen → Backup wiederherstellen … holst du sie zurück, auch auf einem neuen Gerät. Außerdem sind deine Einträge Teil deines Geräte-Backups (iCloud-Backup oder Backup auf deinem Computer).
 
 ### Welche Funktionen brauchen Apple Intelligence?
 Das Lesen von Belegen, die Monats- und Jahreszusammenfassungen und die Kategorievorschläge für Apple Pay-Zahlungen. Dafür brauchst du ein Gerät, das Apple Intelligence unterstützt, und Apple Intelligence muss in den Einstellungen aktiviert sein. Alles andere funktioniert auf jedem unterstützten Gerät.
@@ -41,7 +43,7 @@ Tippe in den Einträgen, einer Kategorie oder der Suche oben rechts auf den Sort
 Tippe in der Übersicht auf die Karte „Wiederkehrende Einträge“ unter den Monats- und Jahreskarten, oder öffne die Suche und tippe auf die Kachel „Wiederkehrende Einträge“ nach den Einnahmen. Tippe dann auf den Eintrag, oder wische ihn zur Seite, um ihn zu beenden. Du kannst Betrag, Beschreibung, Kategorie, Intervall oder nächstes Datum für die kommenden Einträge ändern oder auf „Wiederholung beenden“ tippen. Die bereits hinzugefügten Einträge bleiben, wie sie sind. Bearbeitest du stattdessen einen seiner Einträge, fragt Capitly, ob die Änderung nur für diesen oder für alle zukünftigen Einträge gilt. Oben auf diesem Bildschirm siehst du, was deine wiederkehrenden Einträge in einem durchschnittlichen Monat und im Jahr ausmachen; die Karte in der Übersicht zeigt es ebenfalls, pro Monat oder pro Jahr wie die Karte darüber.
 
 ### Welche Währung nutzt Capitly?
-Deine Hauptwährung: zuerst die Währung der Region deines Geräts, gespeichert mit deinen Daten. Änderst du die Region später, bleibt sie gleich. Capitly fragt dich einmal, ob du wechseln willst.
+Die Währung der Region deines Geräts. Ab Version 1.1 ist das deine Hauptwährung: Sie wird mit deinen Daten gespeichert, und du kannst sie in den Einstellungen ändern. Änderst du die Region später, bleibt sie gleich. Capitly fragt dich einmal, ob du wechseln willst.
 
 ### Kann ich meine Hauptwährung ändern?
 Ja, unter Einstellungen → Hauptwährung. Capitly rechnet jeden Eintrag mit dem Referenzkurs der Europäischen Zentralbank seines Tages um. Wiederkehrende Einträge werden einmal mit dem heutigen Kurs umgerechnet. Für den Wechsel brauchst du eine Internetverbindung. Sichere vorher ein Backup, wenn du den jetzigen Stand behalten willst. Einen weiteren Wechsel kannst du starten, sobald alle Einträge umgerechnet sind. Wechselst du zur alten Währung zurück, rechnet Capitly alle Einträge erneut um. Die Beträge können dann um ein paar Cent abweichen.

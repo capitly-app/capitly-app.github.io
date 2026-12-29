@@ -7,6 +7,8 @@ permalink: /support/
 
 Questions, problems or ideas? Write to **denken-serum.2p@icloud.com**, or use Settings → Give Feedback in the app, which adds the app and system version for you.
 
+**Coming in January 2027:** Backups, payments in other currencies, switching the main currency and managing recurring entries are new in Capitly 1.1.
+
 ## Frequently asked questions
 
 ### Where is my data stored?
@@ -16,7 +18,7 @@ Only on your device. Capitly has no account and no tracking, so nobody else can 
 Capitly doesn't sync between devices. Each iPhone or iPad keeps its own entries.
 
 ### How do I keep my data safe?
-Use Settings → Save Backup… to save an unencrypted file with all your data (entries, recurring entries, categories and main currency), for example to iCloud Drive, and Settings → Restore Backup… to bring it back, also on a new device. Your entries are also part of your device backup (iCloud Backup or a backup on your computer).
+From version 1.1, use Settings → Save Backup… to save an unencrypted file with all your data (entries, recurring entries, categories and main currency), for example to iCloud Drive, and Settings → Restore Backup… to bring it back, also on a new device. Your entries are also part of your device backup (iCloud Backup or a backup on your computer).
 
 ### Which features need Apple Intelligence?
 Reading receipts, the month and year summaries and the category suggestions for Apple Pay payments. They need a device that supports Apple Intelligence, with Apple Intelligence turned on in Settings. Everything else works on every supported device.
@@ -40,7 +42,7 @@ On the entries, category and search screens, tap the sort button at the top righ
 Tap the Recurring Entries card on the overview, below the month and year cards, or open Search and tap the Recurring Entries tile after Income. Then tap the entry, or swipe it to stop it. You can change the amount, description, category, interval or next date for the entries to come, or tap Stop Repeating. The entries already added stay as they are. When you edit one of its entries instead, Capitly asks whether the change is for this entry only or for all future entries. The top of that screen shows what your recurring entries come to in an average month and in a year; the card on the overview shows it too, per month or per year as the card above it.
 
 ### Which currency does Capitly use?
-Your main currency: at first the currency of your device's region, saved with your data. It doesn't change by itself if you change the region later; Capitly asks you once whether to switch.
+The currency of your device's region. From version 1.1, this is your main currency: it is saved with your data, and you can change it in Settings. It doesn't change by itself if you change the region later; Capitly asks you once whether to switch.
 
 ### Can I change my main currency?
 Yes, in Settings → Main Currency. Every entry is converted with the European Central Bank's reference rate of its own day, and recurring entries once with today's rate. The switch needs an internet connection. Save a backup first if you want to keep the current state. You can start another switch once all entries are converted. If you switch back to your old currency, Capitly converts every entry again, so amounts can differ by a few cents.
