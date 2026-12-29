@@ -6,7 +6,7 @@ permalink: /de/privacy/
 
 # Datenschutzerklärung für Capitly
 
-Stand: 9. Dezember 2026
+Stand: 22. Dezember 2026
 
 Capitly ist eine Finanz-App für iPhone und iPad. Sie ist so gebaut, dass deine Finanzdaten bei dir bleiben: kein Konto, kein Tracking. Diese Erklärung beschreibt, was das im Einzelnen bedeutet.
 
@@ -94,11 +94,11 @@ Diese Website setzt keine Cookies und nutzt keine Analyse-Tools und kein Trackin
 
 ## Deine Rechte
 
-Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Da Capitly keine personenbezogenen Daten erhebt, betreffen diese Rechte vor allem E-Mails, die du uns geschickt hast. Schreib uns dazu an die oben genannte Adresse.
+Nach der DSGVO (im Vereinigten Königreich der UK GDPR, in der Schweiz dem Datenschutzgesetz) hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Da Capitly keine personenbezogenen Daten erhebt, betreffen diese Rechte vor allem E-Mails, die du uns geschickt hast. Schreib uns dazu an die oben genannte Adresse.
 
 **Widerspruchsrecht:** Soweit wir Daten auf Grundlage unseres berechtigten Interesses verarbeiten (Art. 6 Abs. 1 lit. f DSGVO), kannst du dem aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO). Wir verarbeiten die Daten dann nicht mehr, es sei denn, es liegen zwingende schutzwürdige Gründe vor.
 
-Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht, Promenade 18, 91522 Ansbach, [www.lda.bayern.de](https://www.lda.bayern.de).
+Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht, Promenade 18, 91522 Ansbach, [www.lda.bayern.de](https://www.lda.bayern.de). Du kannst dich auch an die Behörde deines Wohnorts wenden, etwa in der Schweiz an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten ([www.edoeb.admin.ch](https://www.edoeb.admin.ch)) oder im Vereinigten Königreich an das Information Commissioner's Office ([ico.org.uk](https://ico.org.uk)).
 
 ## Änderungen
 

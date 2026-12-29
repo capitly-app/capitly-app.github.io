@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Capitly Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 22 December 2026
 
 Capitly is a personal finance app for iPhone and iPad. It is built so that your financial data stays with you: there is no account and no tracking. This policy explains what that means in detail.
 
@@ -93,11 +93,11 @@ This website sets no cookies and uses no analytics or tracking.
 
 ## Your rights
 
-Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection. Because Capitly does not collect personal data, these rights mainly concern emails you have sent us. Contact us at the address above.
+Under the GDPR (in the United Kingdom the UK GDPR, in Switzerland the Federal Act on Data Protection) you have the right to access, rectification, erasure, restriction of processing, data portability and objection. Because Capitly does not collect personal data, these rights mainly concern emails you have sent us. Contact us at the address above.
 
 **Right to object:** Where we process data based on our legitimate interest (Art. 6(1)(f) GDPR), you can object at any time on grounds relating to your particular situation (Art. 21 GDPR). We will then stop processing it unless there are compelling legitimate grounds.
 
-You also have the right to lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Bavarian Data Protection Authority (Bayerisches Landesamt für Datenschutzaufsicht), Promenade 18, 91522 Ansbach, Germany, [www.lda.bayern.de](https://www.lda.bayern.de).
+You also have the right to lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Bavarian Data Protection Authority (Bayerisches Landesamt für Datenschutzaufsicht), Promenade 18, 91522 Ansbach, Germany, [www.lda.bayern.de](https://www.lda.bayern.de). You can also contact the authority where you live, for example in the United Kingdom the Information Commissioner's Office ([ico.org.uk](https://ico.org.uk)) or in Switzerland the Federal Data Protection and Information Commissioner ([www.edoeb.admin.ch](https://www.edoeb.admin.ch)).
 
 ## Changes
 
